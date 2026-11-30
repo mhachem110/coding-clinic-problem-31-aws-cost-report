@@ -1,0 +1,68 @@
+{
+  "ResultsByTime": [
+    {
+      "TimePeriod": {"Start": "2026-11-23", "End": "2026-11-24"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "18.50", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.00", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.00", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-24", "End": "2026-11-25"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "19.25", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.20", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.10", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-25", "End": "2026-11-26"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "20.10", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.10", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.15", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-26", "End": "2026-11-27"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "18.80", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.00", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.05", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-27", "End": "2026-11-28"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "19.75", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.30", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.20", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-28", "End": "2026-11-29"},
+      "Estimated": false,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "21.30", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.40", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.25", "Unit": "USD"}}}
+      ]
+    },
+    {
+      "TimePeriod": {"Start": "2026-11-29", "End": "2026-11-30"},
+      "Estimated": true,
+      "Groups": [
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "22.40", "Unit": "USD"}}},
+        {"Keys": ["Amazon Relational Database Service", "Environment$prod"], "Metrics": {"UnblendedCost": {"Amount": "6.50", "Unit": "USD"}}},
+        {"Keys": ["Amazon Simple Storage Service", "Environment$dev"], "Metrics": {"UnblendedCost": {"Amount": "2.30", "Unit": "USD"}}},
+        {"Keys": ["Amazon Elastic Compute Cloud - Compute", "Environment$"], "Metrics": {"UnblendedCost": {"Amount": "1.00", "Unit": "USD"}}}
+      ]
+    }
+  ]
+}
